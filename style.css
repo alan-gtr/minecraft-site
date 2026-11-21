@@ -55,6 +55,7 @@ body {
 .container {
   max-width: 1350px;
   margin: 0 auto;
+
 }
 .buy-now {
   color: rgba(134, 212, 98, 1);
@@ -161,6 +162,7 @@ border: none;
 display: flex;
 gap: 27px;
 list-style-type: none;
+
 }
 .gallery__item {
 width: 100px;
@@ -176,4 +178,53 @@ object-position: center;
 }
 .gallery__item.active {
 border-color: #86D562;
+}
+.gallery__card-width {
+width: 556px;
+}
+.gallery__card {
+background-color: #171615;
+
+height: 275px;
+position: absolute;
+display: flex;
+align-items: center;
+ padding: 0 80px 0 40px;
+}
+.gallery__title {
+color: white;
+}
+.gallery__text {
+color: #6B6562;
+}
+.gallery__link {
+  background-color: #3C8527;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  color: rgb(255, 255, 255);
+  justify-content: center;
+  text-transform: uppercase;
+  font-size: 20px;
+  padding: 10px 20px;
+  gap: 20px;
+  border-top: 6px solid #52A535;
+  border-bottom: 6px solid #2A641C;
+  outline: 2px solid #262423;
+  font-weight: bold;
+}
+.gallery__link svg {
+  transform: rotate(-90deg);
+  width: 14px;
+  height: 8px;
+}
+.gallery__link:hover {
+  background-color: #367723;
+}
+.gallery__container {
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  justify-content: center;
 }
