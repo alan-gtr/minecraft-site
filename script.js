@@ -112,3 +112,57 @@ galleryImages.forEach(el => {
 })
 changeCard(0)
 checkActiveImage()
+const offerCards = [
+    {
+        img: "img/33333333.jpg",
+        title: "Minecraft",
+        description: "Игра-песочница на выживание, приключения Одиночный и многопользовательский режимы",
+        icons: ["windows", "linux", "xbox"] 
+
+    },
+    {
+        img: "img/майнкрафт данж 2.jpg",
+        title: "Minecraft Dungeons II",
+        description: "Одиночный и многопользовательский режимы",
+         icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"]
+    },
+    {
+        img: "img/майнкрафт данж.webp",
+         title: "Minecraft Dungeons",
+           description: "Данжен-кроулер, RPG-экшн Одиночный и многопользовательский режимы",
+ icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"]
+    },
+    {
+        img: "img/майнкрафт легендс.webp",
+        title: "Minecraft Legends",
+        description: "RPG-экшн, стратегия Одиночный и многопользовательский режимы",
+         icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"]
+    }
+]
+
+const productCards = document.querySelector(".product-cards")
+const productCardTemplate = document.querySelector("#product-card-template")
+offerCards.forEach(card=>{
+const productCard = productCardTemplate.content.cloneNode(true) // копируем карточку из шаблона product-card-template
+
+    // обращаемся к содержимому копии карточки
+
+    const img = productCard.querySelector(".product__image")
+    const title = productCard.querySelector(".product__title")
+    const description = productCard.querySelector(".prodict__description")
+
+    // заполняем содержимое копии карточки
+
+    img.src = card.img
+    title.textContent = card.title
+    description.textContent = card.description
+
+    // теперь, добавляем наполненную копию карточки на страницу
+
+    productCards.appendChild(productCard)
+
+    // productCards - div в который мы добавляем карточки
+    // appendChild - метод с помощь которого можно положить
+    // один элемент внутрь другог
+
+})
