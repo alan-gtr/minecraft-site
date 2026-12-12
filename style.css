@@ -18,6 +18,7 @@ body {
 .pixel-text {
    font-family:"MinecraftSeven", sans-serif;
 }
+
 .header {
   background-color: #262423df;
   padding: 20px 0;
@@ -242,7 +243,6 @@ color: #6B6562;
   font-weight: bold;
 }
 .gallery__link svg {
-  transform: rotate(-90deg);
   width: 14px;
   height: 8px;
 }
@@ -371,7 +371,7 @@ padding-right: 60px;
   
 }
 .promo__link svg {
-  transform: rotate(-90deg) scale(1.5);
+  transform: scale(1.5);
 }
 .promo__title {
   font-size: 40px;

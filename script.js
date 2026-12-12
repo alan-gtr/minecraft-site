@@ -7,10 +7,18 @@ const headerHeight = header.offsetHeight
 collapsiblePanel.style.top = `${headerHeight}px`
 itemsWithArrow.forEach(el => {
     const r = w.content.cloneNode(true)
-    el.appendChild(r)
- })
+    if (el.classList.contains("arrow-right")) {
+        const span = document.createElement("span")
+        span.style.transform = "rotate(-90deg)";
+        span.appendChild(r)
+        el.appendChild(span)
+    }
+    else {
+        el.appendChild(r)
+    }
+})
 headerInteractiveItems.forEach(el => {
-   
+
     el.addEventListener("click", () => {
         collapsiblePanel.classList.toggle("open")
     })
@@ -69,10 +77,10 @@ const galerySource = [
             alt: "Наборы звуковых эффектов"
         }
     },
-    
+
 ]
 
-galerySource.forEach((el,index) => {
+galerySource.forEach((el, index) => {
     const li = document.createElement("li")
     li.classList.add("gallery__item")
     const img = document.createElement("img")
@@ -82,17 +90,17 @@ galerySource.forEach((el,index) => {
 
     img.addEventListener("click", () => {
         mainImg.src = img.src
-          changeCard(index)
+        changeCard(index)
     })
     li.appendChild(img)
     galeryList.appendChild(li)
 })
 const galleryImages = document.querySelectorAll(`.gallery__img`)
-function changeCard (index) {
-       galeryTitle.textContent = galerySource[index].card.title
-        galleryText.textContent = galerySource[index].card.text
-        galleryLink.href = galerySource[index].card.link.href
-        galleryLinkText.textContent = galerySource[index].card.link.text
+function changeCard(index) {
+    galeryTitle.textContent = galerySource[index].card.title
+    galleryText.textContent = galerySource[index].card.text
+    galleryLink.href = galerySource[index].card.link.href
+    galleryLinkText.textContent = galerySource[index].card.link.text
 }
 function checkActiveImage() {
     galleryImages.forEach(el => {
@@ -106,7 +114,7 @@ function checkActiveImage() {
 }
 galleryImages.forEach(el => {
     el.addEventListener("click", () => {
-   
+
         checkActiveImage()
     })
 })
@@ -117,37 +125,37 @@ const offerCards = [
         img: "img/майнкрафт.jpg",
         title: "Minecraft",
         description: "Игра-песочница на выживание, приключения Одиночный и многопользовательский режимы",
-        icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo", "apple", "android", "chrome", "fire"], 
+        icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo", "apple", "android", "chrome", "fire"],
         href: "https://www.minecraft.net/ru-ru/about-minecraft"
     },
     {
         img: "img/майнкрафт данж 2.jpg",
         title: "Minecraft Dungeons II",
         description: "Одиночный и многопользовательский режимы",
-         icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"],
-         href: "https://www.minecraft.net/ru-ru/about-dungeons-ii"
+        icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"],
+        href: "https://www.minecraft.net/ru-ru/about-dungeons-ii"
     },
     {
         img: "img/майнкрафт данж.webp",
-         title: "Minecraft Dungeons",
-           description: "Данжен-кроулер, RPG-экшн Одиночный и многопользовательский режимы",
- icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"],
-  href: "https://www.minecraft.net/ru-ru/about-dungeons"
+        title: "Minecraft Dungeons",
+        description: "Данжен-кроулер, RPG-экшн Одиночный и многопользовательский режимы",
+        icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"],
+        href: "https://www.minecraft.net/ru-ru/about-dungeons"
     },
     {
         img: "img/майнкрафт легендс.webp",
         title: "Minecraft Legends",
         description: "RPG-экшн, стратегия Одиночный и многопользовательский режимы",
-         icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"],
-          href: "https://www.minecraft.net/ru-ru/about-legends"
-    }, 
-    
+        icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"],
+        href: "https://www.minecraft.net/ru-ru/about-legends"
+    },
+
 ]
 
 const productCards = document.querySelector(".product-cards")
 const productCardTemplate = document.querySelector("#product-card-template")
-offerCards.forEach(card=>{
-const productCard = productCardTemplate.content.cloneNode(true) // копируем карточку из шаблона product-card-template
+offerCards.forEach(card => {
+    const productCard = productCardTemplate.content.cloneNode(true) // копируем карточку из шаблона product-card-template
 
     // обращаемся к содержимому копии карточки
 
@@ -163,10 +171,10 @@ const productCard = productCardTemplate.content.cloneNode(true) // копиру�
     img.src = card.img
     title.textContent = card.title
     description.textContent = card.description
-    card.icons.forEach(icon=>{
+    card.icons.forEach(icon => {
         const template = document.querySelector(`#${icon}`)
         const svg = template.content.cloneNode(true)
-    svg.querySelector("svg").classList.add("product__card-icon") 
+        svg.querySelector("svg").classList.add("product__card-icon")
         const li = document.createElement("li")
         li.appendChild(svg)
         platforms.appendChild(li)
