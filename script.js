@@ -114,30 +114,34 @@ changeCard(0)
 checkActiveImage()
 const offerCards = [
     {
-        img: "img/33333333.jpg",
+        img: "img/майнкрафт.jpg",
         title: "Minecraft",
         description: "Игра-песочница на выживание, приключения Одиночный и многопользовательский режимы",
-        icons: ["windows", "linux", "xbox"] 
-
+        icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo", "apple", "android", "chrome", "fire"], 
+        href: "https://www.minecraft.net/ru-ru/about-minecraft"
     },
     {
         img: "img/майнкрафт данж 2.jpg",
         title: "Minecraft Dungeons II",
         description: "Одиночный и многопользовательский режимы",
-         icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"]
+         icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"],
+         href: "https://www.minecraft.net/ru-ru/about-dungeons-ii"
     },
     {
         img: "img/майнкрафт данж.webp",
          title: "Minecraft Dungeons",
            description: "Данжен-кроулер, RPG-экшн Одиночный и многопользовательский режимы",
- icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"]
+ icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"],
+  href: "https://www.minecraft.net/ru-ru/about-dungeons"
     },
     {
         img: "img/майнкрафт легендс.webp",
         title: "Minecraft Legends",
         description: "RPG-экшн, стратегия Одиночный и многопользовательский режимы",
-         icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"]
-    }
+         icons: ["windows", "linux", "xbox", "playstation", "steam", "nintendo"],
+          href: "https://www.minecraft.net/ru-ru/about-legends"
+    }, 
+    
 ]
 
 const productCards = document.querySelector(".product-cards")
@@ -149,17 +153,31 @@ const productCard = productCardTemplate.content.cloneNode(true) // копиру�
 
     const img = productCard.querySelector(".product__image")
     const title = productCard.querySelector(".product__title")
-    const description = productCard.querySelector(".prodict__description")
+    const description = productCard.querySelector(".product__description")
+    const platforms = productCard.querySelector(".product__card-platforms")
+    const link = productCard.querySelector(".product__link")
+
 
     // заполняем содержимое копии карточки
 
     img.src = card.img
     title.textContent = card.title
     description.textContent = card.description
+    card.icons.forEach(icon=>{
+        const template = document.querySelector(`#${icon}`)
+        const svg = template.content.cloneNode(true)
+    svg.querySelector("svg").classList.add("product__card-icon") 
+        const li = document.createElement("li")
+        li.appendChild(svg)
+        platforms.appendChild(li)
 
+    })
+    link.href = card.href
     // теперь, добавляем наполненную копию карточки на страницу
 
+
     productCards.appendChild(productCard)
+
 
     // productCards - div в который мы добавляем карточки
     // appendChild - метод с помощь которого можно положить

@@ -1,221 +1,839 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Pixelify+Sans:regular,500,600,700"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<head>
-  <link
-    href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
-    rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css?family=Pixelify+Sans:regular,500,600,700" rel="stylesheet" />
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Document</title>
-  <link rel="stylesheet" href="style.css" />
+  <body>
+    <header class="header">
+      <nav class="header__nav container">
+        <a class="header__logo" href="/"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            version="1.1"
+            id="MCCB_Logo_Primary"
+            x="0px"
+            y="0px"
+            viewBox="0 0 300 51"
+            style="enable-background: new 0 0 300 51"
+            xml:space="preserve"
+          >
+            <style type="text/css">
+              .st0 {
+                fill: #3d3938;
+              }
 
-</head>
-
-<body>
-  <header class="header">
-    <nav class="header__nav container">
-      <a class="header__logo" href="/"><svg xmlns="http://www.w3.org/2000/svg"
-          xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="MCCB_Logo_Primary" x="0px" y="0px"
-          viewBox="0 0 300 51" style="enable-background: new 0 0 300 51" xml:space="preserve">
-          <style type="text/css">
-            .st0 {
-              fill: #3d3938;
-            }
-
-            .st1 {
-              fill: #d0c5c0;
-            }
-          </style>
-          <g>
-            <path
-              d="M293.2,18.5l5.4-8.9l-3-9.6H90.8l-1,7L88,0H40.3l-1.6,6.6h-4l-0.9,3.6L28.4,0H12.9L1,38l9.4,13L26,51l1.9-7.2h6.3l4.2,7.2   h47.9l1.1-8.3l2.7,8.3h160.2l6.5-13.4h5.9l5.4-10.7l5.8,24.1H290l8.9-13L293.2,18.5z M154.8,27.5l0-4.5h13.8l0.1,4.5H154.8z" />
-            <polygon class="st0" points="11.8,48.4 4,37.6 16.7,37.6 23.9,48.4  " />
-            <polygon class="st0" points="63.2,37.6 50.5,37.6 56,48.4 68,48.4  " />
-            <polygon class="st0" points="67.5,37.6 72,48.4 84,48.4 80.2,37.6  " />
-            <polygon class="st0" points="105.6,37.6 108.1,48.4 136.2,48.4 135.2,37.6  " />
-            <polygon class="st0" points="169.1,37.6 168.3,48.4 140.2,48.4 139.4,37.6  " />
-            <polygon class="st0" points="173.3,37.6 186,37.6 184.3,48.4 172.3,48.4  " />
-            <polygon class="st0" points="190.2,37.6 188.3,48.4 200.4,48.4 202.9,37.6  " />
-            <polygon class="st0" points="207.2,37.6 204.4,48.4 216.4,48.4 219.9,37.6  " />
-            <polygon class="st0" points="224.1,37.6 220.4,48.4 232.5,48.4 236.8,37.6  " />
-            <polygon class="st0" points="241,37.6 236.5,48.4 248.5,48.4 253.7,37.6  " />
-            <polygon class="st0" points="283.4,37.6 276.6,48.4 288.6,48.4 296.1,37.6  " />
-            <polygon class="st0" points="88.6,37.6 92.1,48.4 104.1,48.4 101.3,37.6  " />
-            <polygon class="st0" points="33.6,37.6 46.3,37.6 51.9,48.4 39.9,48.4  " />
+              .st1 {
+                fill: #d0c5c0;
+              }
+            </style>
             <g>
+              <path
+                d="M293.2,18.5l5.4-8.9l-3-9.6H90.8l-1,7L88,0H40.3l-1.6,6.6h-4l-0.9,3.6L28.4,0H12.9L1,38l9.4,13L26,51l1.9-7.2h6.3l4.2,7.2   h47.9l1.1-8.3l2.7,8.3h160.2l6.5-13.4h5.9l5.4-10.7l5.8,24.1H290l8.9-13L293.2,18.5z M154.8,27.5l0-4.5h13.8l0.1,4.5H154.8z"
+              />
+              <polygon
+                class="st0"
+                points="11.8,48.4 4,37.6 16.7,37.6 23.9,48.4  "
+              />
+              <polygon
+                class="st0"
+                points="63.2,37.6 50.5,37.6 56,48.4 68,48.4  "
+              />
+              <polygon
+                class="st0"
+                points="67.5,37.6 72,48.4 84,48.4 80.2,37.6  "
+              />
+              <polygon
+                class="st0"
+                points="105.6,37.6 108.1,48.4 136.2,48.4 135.2,37.6  "
+              />
+              <polygon
+                class="st0"
+                points="169.1,37.6 168.3,48.4 140.2,48.4 139.4,37.6  "
+              />
+              <polygon
+                class="st0"
+                points="173.3,37.6 186,37.6 184.3,48.4 172.3,48.4  "
+              />
+              <polygon
+                class="st0"
+                points="190.2,37.6 188.3,48.4 200.4,48.4 202.9,37.6  "
+              />
+              <polygon
+                class="st0"
+                points="207.2,37.6 204.4,48.4 216.4,48.4 219.9,37.6  "
+              />
+              <polygon
+                class="st0"
+                points="224.1,37.6 220.4,48.4 232.5,48.4 236.8,37.6  "
+              />
+              <polygon
+                class="st0"
+                points="241,37.6 236.5,48.4 248.5,48.4 253.7,37.6  "
+              />
+              <polygon
+                class="st0"
+                points="283.4,37.6 276.6,48.4 288.6,48.4 296.1,37.6  "
+              />
+              <polygon
+                class="st0"
+                points="88.6,37.6 92.1,48.4 104.1,48.4 101.3,37.6  "
+              />
+              <polygon
+                class="st0"
+                points="33.6,37.6 46.3,37.6 51.9,48.4 39.9,48.4  "
+              />
               <g>
-                <path class="st1"
-                  d="M37.2,23h-4.1l-1.9,7.2h-8.3l2-7.2h-4.1l-4.2,14.6H4L14.8,2.6h11.8l-1.9,6.6h4L26.9,16h8.1l1.8-6.8h4     l1.6-6.6h11.8l-7.8,34.9H33.6L37.2,23z" />
-                <path class="st1" d="M58,2.6h11.8l-6.6,34.9H50.5L58,2.6z" />
-                <path class="st1"
-                  d="M109.1,2.6h27.5l-0.3,6.6h-15.9l-0.5,6.8H136l-0.3,7h-16.4l-0.5,7.2h16.7l-0.3,7.4h-29.6L109.1,2.6z" />
-                <path class="st1" d="M140.5,2.6H168l0.2,6.6h-15.9l-0.1,20.9h16.7l0.2,7.4h-29.6L140.5,2.6z" />
-                <path class="st1"
-                  d="M189.1,23H185l1,14.6h-12.7l-1.4-34.9l27.5,0l1.3,13.3h-4l0.3,3.5h4.1l1.8,18.1h-12.7L189.1,23z M184.1,9.2     l0.4,6.8h4l-0.5-6.8H184.1z" />
-                <path class="st1" d="M234.8,2.6h27.5l1.6,6.6h-15.9l1.4,6.8h16.2l1.7,7h-16.4l3,14.6H241L234.8,2.6z" />
-                <path class="st1" d="M275.8,9.2h-8l-1.6-6.6h27.5l2,6.6h-8l8.3,28.3h-12.7L275.8,9.2z" />
-                <path class="st1"
-                  d="M90.1,26.5H86l1-7.1h-4.1l-2.8,18.1H67.5l6.3-34.9h11.8l-1,6.6h4l-1,6.8h4l1.8-13.3h11.8l-3.8,34.9H88.6     L90.1,26.5z" />
+                <g>
+                  <path
+                    class="st1"
+                    d="M37.2,23h-4.1l-1.9,7.2h-8.3l2-7.2h-4.1l-4.2,14.6H4L14.8,2.6h11.8l-1.9,6.6h4L26.9,16h8.1l1.8-6.8h4     l1.6-6.6h11.8l-7.8,34.9H33.6L37.2,23z"
+                  />
+                  <path class="st1" d="M58,2.6h11.8l-6.6,34.9H50.5L58,2.6z" />
+                  <path
+                    class="st1"
+                    d="M109.1,2.6h27.5l-0.3,6.6h-15.9l-0.5,6.8H136l-0.3,7h-16.4l-0.5,7.2h16.7l-0.3,7.4h-29.6L109.1,2.6z"
+                  />
+                  <path
+                    class="st1"
+                    d="M140.5,2.6H168l0.2,6.6h-15.9l-0.1,20.9h16.7l0.2,7.4h-29.6L140.5,2.6z"
+                  />
+                  <path
+                    class="st1"
+                    d="M189.1,23H185l1,14.6h-12.7l-1.4-34.9l27.5,0l1.3,13.3h-4l0.3,3.5h4.1l1.8,18.1h-12.7L189.1,23z M184.1,9.2     l0.4,6.8h4l-0.5-6.8H184.1z"
+                  />
+                  <path
+                    class="st1"
+                    d="M234.8,2.6h27.5l1.6,6.6h-15.9l1.4,6.8h16.2l1.7,7h-16.4l3,14.6H241L234.8,2.6z"
+                  />
+                  <path
+                    class="st1"
+                    d="M275.8,9.2h-8l-1.6-6.6h27.5l2,6.6h-8l8.3,28.3h-12.7L275.8,9.2z"
+                  />
+                  <path
+                    class="st1"
+                    d="M90.1,26.5H86l1-7.1h-4.1l-2.8,18.1H67.5l6.3-34.9h11.8l-1,6.6h4l-1,6.8h4l1.8-13.3h11.8l-3.8,34.9H88.6     L90.1,26.5z"
+                  />
+                </g>
+                <path
+                  class="st1"
+                  d="M230.8,2.6h-27.5l3.8,34.9h12.7l-1.5-11h4.1l1.6,11h12.7L230.8,2.6z M221.6,15.4h2l1,6.4h-2.7l-0.3-2.3h-4.1    l0.3,2.3H215l-0.8-6.4h2l-0.2-1.7h-4.7l-0.6-4.5h5.3l0.5,3.9h4L220,9.2h5.3l0.7,4.5h-4.7L221.6,15.4z"
+                />
               </g>
-              <path class="st1"
-                d="M230.8,2.6h-27.5l3.8,34.9h12.7l-1.5-11h4.1l1.6,11h12.7L230.8,2.6z M221.6,15.4h2l1,6.4h-2.7l-0.3-2.3h-4.1    l0.3,2.3H215l-0.8-6.4h2l-0.2-1.7h-4.7l-0.6-4.5h5.3l0.5,3.9h4L220,9.2h5.3l0.7,4.5h-4.7L221.6,15.4z" />
-            </g>
-          </g>
-        </svg></a>
-      <ul class="header__menu">
-        <li class="header__item item-with-arrow header__interactive-item">игры</li>
-        <li class="header__item item-with-arrow header__interactive-item">магазин</li>
-        <li class="header__item item-with-arrow header__interactive-item">изучить</li>
-        <li class="header__item item-with-arrow header__interactive-item">собщество</li>
-        <li class="header__item ">поддержка</li>
-      </ul>
-      <ul class="header__menu">
-        <li class="buy-now">купить сейчас</li>
-        <li class="header__item item-with-arrow header__interactive-item">
-          <svg width="20" height="20" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="400" y="400" width="100" height="100" fill="currentColor" />
-            <rect x="500" y="300" width="100" height="100" fill="currentColor" />
-            <rect x="500" y="200" width="100" height="100" fill="currentColor" />
-            <rect x="400" y="100" width="100" height="100" fill="currentColor" />
-            <rect x="300" width="100" height="100" fill="currentColor" />
-            <rect x="200" width="100" height="100" fill="currentColor" />
-            <rect x="100" y="100" width="100" height="100" fill="currentColor" />
-            <rect y="200" width="100" height="100" fill="currentColor" />
-            <rect y="300" width="100" height="100" fill="currentColor" />
-            <rect x="100" y="393" width="100" height="100" fill="currentColor" />
-            <rect x="200" y="493" width="100" height="100" fill="currentColor" />
-            <rect x="300" y="493" width="100" height="100" fill="currentColor" />
-            <rect x="700" y="700" width="100" height="100" fill="currentColor" />
-            <rect x="500" y="500" width="100" height="100" fill="currentColor" />
-            <rect x="600" y="600" width="100" height="100" fill="currentColor" />
-          </svg>
-        </li>
-        <li class="header__item item-with-arrow"><svg width="15" height="15" viewBox="0 0 800 800" fill="none"
-            xmlns="http://www.w3.org/2000/svg">
-            <rect y="700" width="100" height="100" fill="" />
-            <rect x="100" y="600" width="100" height="100" fill="currentColor" />
-            <rect x="200" y="500" width="100" height="100" fill="currentColor" />
-            <rect x="100" y="400" width="100" height="100" fill="currentColor" />
-            <rect x="100" y="100" width="100" height="100" fill="currentColor" />
-            <rect x="200" width="100" height="100" fill="currentColor" />
-            <rect x="300" width="100" height="100" fill="currentColor" />
-            <rect x="100" y="200" width="100" height="100" fill="currentColor" />
-            <rect x="100" y="300" width="100" height="100" fill="currentColor" />
-            <rect width="100" height="100" transform="matrix(-1 0 0 1 800 700)" fill="currentColor" />
-            <rect width="100" height="100" transform="matrix(-1 0 0 1 700 600)" fill="currentColor" />
-            <rect width="100" height="100" transform="matrix(-1 0 0 1 600 500)" fill="currentColor" />
-            <rect width="100" height="100" transform="matrix(-1 0 0 1 700 400)" fill="currentColor" />
-            <rect width="100" height="100" transform="matrix(-1 0 0 1 700 100)" fill="currentColor" />
-            <rect width="100" height="100" transform="matrix(-1 0 0 1 600 0)" fill="currentColor" />
-            <rect width="100" height="100" transform="matrix(-1 0 0 1 500 0)" fill="currentColor" />
-            <rect width="100" height="100" transform="matrix(-1 0 0 1 700 200)" fill="currentColor" />
-            <rect width="100" height="100" transform="matrix(-1 0 0 1 700 300)" fill="currentColor" />
-          </svg>
-          учетная запись</li>
-      </ul>
-    </nav>
-    <div class="collapsible-panel">
-      <div class="collapsible-panel-content">
-        <div class="search-content">
-          <section class="search-block">
-            <h2 class="search-block__title">Поиск</h2>
-            <label class="search-input-wrap">
-
-              <svg width="24" height="24" viewBox="0 0 1100 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="600" y="600" width="100" height="100" fill="#D9D9D9" />
-                <rect x="100" y="600" width="100" height="100" fill="#D9D9D9" />
-                <rect x="100" y="100" width="100" height="100" fill="#D9D9D9" />
-                <rect x="600" y="100" width="100" height="100" fill="#D9D9D9" />
-                <rect x="200" y="700" width="400" height="100" fill="#D9D9D9" />
-                <rect x="200" width="400" height="100" fill="#D9D9D9" />
-                <rect x="700" y="200" width="100" height="400" fill="#D9D9D9" />
-                <rect y="200" width="100" height="400" fill="#D9D9D9" />
-                <rect x="700" y="700" width="100" height="100" fill="#D9D9D9" />
-                <rect x="800" y="800" width="100" height="100" fill="#D9D9D9" />
-                <rect x="900" y="900" width="100" height="100" fill="#D9D9D9" />
-                <rect x="1000" y="1000" width="100" height="100" fill="#D9D9D9" />
-              </svg>
-              <input type="text" class="search-input pixel-text" placeholder="Искать Minecraft.net">
-
-            </label>
+            </g></svg
+        ></a>
+        <ul class="header__menu">
+          <li class="header__item item-with-arrow header__interactive-item">
+            игры
+          </li>
+          <li class="header__item item-with-arrow header__interactive-item">
+            магазин
+          </li>
+          <li class="header__item item-with-arrow header__interactive-item">
+            изучить
+          </li>
+          <li class="header__item item-with-arrow header__interactive-item">
+            собщество
+          </li>
+          <li class="header__item">поддержка</li>
+        </ul>
+        <ul class="header__menu">
+          <li class="buy-now">купить сейчас</li>
+          <li class="header__item item-with-arrow header__interactive-item">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 800 800"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                x="400"
+                y="400"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="500"
+                y="300"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="500"
+                y="200"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="400"
+                y="100"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect x="300" width="100" height="100" fill="currentColor" />
+              <rect x="200" width="100" height="100" fill="currentColor" />
+              <rect
+                x="100"
+                y="100"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect y="200" width="100" height="100" fill="currentColor" />
+              <rect y="300" width="100" height="100" fill="currentColor" />
+              <rect
+                x="100"
+                y="393"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="200"
+                y="493"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="300"
+                y="493"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="700"
+                y="700"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="500"
+                y="500"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="600"
+                y="600"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+            </svg>
+          </li>
+          <li class="header__item item-with-arrow">
+            <svg
+              width="15"
+              height="15"
+              viewBox="0 0 800 800"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect y="700" width="100" height="100" fill="" />
+              <rect
+                x="100"
+                y="600"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="200"
+                y="500"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="100"
+                y="400"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="100"
+                y="100"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect x="200" width="100" height="100" fill="currentColor" />
+              <rect x="300" width="100" height="100" fill="currentColor" />
+              <rect
+                x="100"
+                y="200"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                x="100"
+                y="300"
+                width="100"
+                height="100"
+                fill="currentColor"
+              />
+              <rect
+                width="100"
+                height="100"
+                transform="matrix(-1 0 0 1 800 700)"
+                fill="currentColor"
+              />
+              <rect
+                width="100"
+                height="100"
+                transform="matrix(-1 0 0 1 700 600)"
+                fill="currentColor"
+              />
+              <rect
+                width="100"
+                height="100"
+                transform="matrix(-1 0 0 1 600 500)"
+                fill="currentColor"
+              />
+              <rect
+                width="100"
+                height="100"
+                transform="matrix(-1 0 0 1 700 400)"
+                fill="currentColor"
+              />
+              <rect
+                width="100"
+                height="100"
+                transform="matrix(-1 0 0 1 700 100)"
+                fill="currentColor"
+              />
+              <rect
+                width="100"
+                height="100"
+                transform="matrix(-1 0 0 1 600 0)"
+                fill="currentColor"
+              />
+              <rect
+                width="100"
+                height="100"
+                transform="matrix(-1 0 0 1 500 0)"
+                fill="currentColor"
+              />
+              <rect
+                width="100"
+                height="100"
+                transform="matrix(-1 0 0 1 700 200)"
+                fill="currentColor"
+              />
+              <rect
+                width="100"
+                height="100"
+                transform="matrix(-1 0 0 1 700 300)"
+                fill="currentColor"
+              />
+            </svg>
+            учетная запись
+          </li>
+        </ul>
+      </nav>
+      <div class="collapsible-panel">
+        <div class="collapsible-panel-content">
+          <div class="search-content">
+            <section class="search-block">
+              <h2 class="search-block__title">Поиск</h2>
+              <label class="search-input-wrap">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 1100 1100"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="600"
+                    y="600"
+                    width="100"
+                    height="100"
+                    fill="#D9D9D9"
+                  />
+                  <rect
+                    x="100"
+                    y="600"
+                    width="100"
+                    height="100"
+                    fill="#D9D9D9"
+                  />
+                  <rect
+                    x="100"
+                    y="100"
+                    width="100"
+                    height="100"
+                    fill="#D9D9D9"
+                  />
+                  <rect
+                    x="600"
+                    y="100"
+                    width="100"
+                    height="100"
+                    fill="#D9D9D9"
+                  />
+                  <rect
+                    x="200"
+                    y="700"
+                    width="400"
+                    height="100"
+                    fill="#D9D9D9"
+                  />
+                  <rect x="200" width="400" height="100" fill="#D9D9D9" />
+                  <rect
+                    x="700"
+                    y="200"
+                    width="100"
+                    height="400"
+                    fill="#D9D9D9"
+                  />
+                  <rect y="200" width="100" height="400" fill="#D9D9D9" />
+                  <rect
+                    x="700"
+                    y="700"
+                    width="100"
+                    height="100"
+                    fill="#D9D9D9"
+                  />
+                  <rect
+                    x="800"
+                    y="800"
+                    width="100"
+                    height="100"
+                    fill="#D9D9D9"
+                  />
+                  <rect
+                    x="900"
+                    y="900"
+                    width="100"
+                    height="100"
+                    fill="#D9D9D9"
+                  />
+                  <rect
+                    x="1000"
+                    y="1000"
+                    width="100"
+                    height="100"
+                    fill="#D9D9D9"
+                  />
+                </svg>
+                <input
+                  type="text"
+                  class="search-input pixel-text"
+                  placeholder="Искать Minecraft.net"
+                />
+              </label>
+            </section>
+            <section class="cards-block">
+              <h2 class="cards-block__title">Популярные открытия</h2>
+              <ul class="cards-list">
+                <li class="offer-card">
+                  <img
+                    class="offer-card__image"
+                    src="img/Search-Panel-Thumb_Vanilla_238x133.webp"
+                    alt=" "
+                  />
+                  <h2 class="pixel-text offer-card__title">Minecraft</h2>
+                </li>
+                <li class="offer-card">
+                  <img
+                    class="offer-card__image"
+                    src="img/Search-Panel-Thumb_Marketplace_238x133.avif"
+                    alt=" "
+                  />
+                  <h2 class="pixel-text offer-card__title">скины и DLC</h2>
+                </li>
+                <li class="offer-card">
+                  <img
+                    class="offer-card__image"
+                    src="img/Search-Panel-Thumb_Skins-Capes_238x133.avif"
+                    alt=" "
+                  />
+                  <h2 class="pixel-text offer-card__title">
+                    изменить скины и плащи JAVA
+                  </h2>
+                </li>
+                <li class="offer-card">
+                  <img
+                    class="offer-card__image"
+                    src="img/Search-Panel-Thumb_Realms_238x133.avif"
+                    alt=" "
+                  />
+                  <h2 class="pixel-text offer-card__title">Minecraft Realms</h2>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="gallery">
+      <img class="gallery__main-image" src="img/222222222.avif" alt="" />
+      <div class="container gallery__container">
+        <div class="gallery__container-content">
+          <div class="collision-block gallery__card-width"></div>
+          <section class="gallery__card gallery__card-width">
+            <div class="gallery__card-decoration card-decoration-first"></div>
+            <div class="gallery__card-decoration card-decoration-second"></div>
+            <div class="gallery__card-decoration card-decoration-third"></div>
+            <div class="gallery__card-content">
+              <h2 class="gallery__title pixel-text">f</h2>
+              <p class="gallery__text">f</p>
+              <a href="#" class="gallery__link item-with-arrow"
+                ><span class="gallery__link-text"></span
+              ></a>
+            </div>
           </section>
-          <section class="cards-block">
-            <h2 class="cards-block__title">Популярные открытия</h2>
-            <ul class="cards-list">
-              <li class="offer-card"><img class="offer-card__image" src="img/Search-Panel-Thumb_Vanilla_238x133.webp"
-                  alt=" ">
-                <h2 class="pixel-text offer-card__title">Minecraft</h2>
-              </li>
-              <li class="offer-card"><img class="offer-card__image"
-                  src="img/Search-Panel-Thumb_Marketplace_238x133.avif" alt=" ">
-                <h2 class="pixel-text offer-card__title">скины и DLC</h2>
-              </li>
-              <li class="offer-card"><img class="offer-card__image"
-                  src="img/Search-Panel-Thumb_Skins-Capes_238x133.avif" alt=" ">
-                <h2 class="pixel-text offer-card__title">изменить скины и плащи JAVA</h2>
-              </li>
-              <li class="offer-card"><img class="offer-card__image" src="img/Search-Panel-Thumb_Realms_238x133.avif"
-                  alt=" ">
-                <h2 class="pixel-text offer-card__title">Minecraft Realms</h2>
-              </li>
-            </ul>
-          </section>
+          <ul class="gallery__list"></ul>
         </div>
       </div>
     </div>
-  </header>
-  <div class="gallery">
-    <img class="gallery__main-image" src="img/222222222.avif" alt="">
-    <div class="container gallery__container">
-      <div class="gallery__container-content">
-        <div class="collision-block gallery__card-width"></div>
-        <section class="gallery__card gallery__card-width">
-          <div class="gallery__card-decoration card-decoration-first"></div>
-          <div class="gallery__card-decoration card-decoration-second"></div> 
-          <div class="gallery__card-decoration card-decoration-third"></div>
-          <div class="gallery__card-content">
-            <h2 class="gallery__title pixel-text">f</h2>
-            <p class="gallery__text">f</p>
-            <a href="#" class="gallery__link item-with-arrow"><span class="gallery__link-text"></span></a>
+    <section class="products">
+      <div class="container">
+        <h2 class="products__title">Познакомься с нашими играми</h2>
+        <div class="product-cards"></div>
+      </div>
+    </section>
+    <section class="promo">
+      <div class="container promo__container">
+        <div class="promo__media">
+          <img class="promo__img" src="img/кард.png" alt="Описание картинки" />
+        </div>
+
+        <div class="promo__body">
+          <div class="promo__box">
+            <h2 class="promo__title pixel-text">DLC THE HUMBLERS AWAKEN</h2>
+            <p class="promo__text">
+              Sift в опасности! Под поверхностью нового измерения зашевелилось
+              нечто древнее — угроза, которая дремала целую вечность, а теперь
+              начинает пробуждаться. Собирай своих верных союзников и
+              отправляйся вглубь неизведанных земель, чтобы бросить вызов
+              недовольным смиренникам и вступить в противоборство с врагами,
+              ответственным за столь жесткое пробуждение!
+            </p>
+            <a
+              class="promo__link item-with-arrow"
+              href="https://www.minecraft.net/ru-ru/article/the-humblers-awaken"
+              >Читать дальше</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer-discount">
+      <div class="container">
+      <div><h2 class="offer-discount__title">Не упусти шанс</h2><p class="offer-discount__text">Улучши свой игровой процесс 
+        с помощью загружаемого контента Minecraft! Воспользуйся этим бесплатным
+         предложением и изучи предложения на Marketplace уже сегодня. Войди в систему
+          и забери то, что тебе принадлежит!</p><a class="offer-discount__button" href="">Выполнить вход и получить</a> <a class="offer-discount__link" href=""></a></div>
+      <div>
+        <div class="mc-card">
+          <div class="mc-card__image-box">
+            <img src="#" alt="Набор скинов Супермена" />
           </div>
 
-        </section>
-        <ul class="gallery__list"></ul>
+          <div class="mc-card__content">
+            <h3 class="mc-card__title">Набор скинов Супермена</h3>
+
+            <div class="mc-card__meta">
+              <span class="mc-card__badge">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
+                  />
+                </svg>
+                Набор скинов
+              </span>
+              <span class="mc-card__author">по Oreville Studios</span>
+            </div>
+
+            <div class="mc-card__footer">
+              <div class="mc-card__rating"><span class="star">★</span> 4.6</div>
+
+              <div class="mc-card__price">
+                <span class="coin-icon">M</span> БЕСПЛАТНО
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-<section class="products">
-<div class="container">
-<h2 class="products__title pixel-text">Познакомься с нашими играми</h2>
-<div class="product-cards"></div>
-</div>
-</section>
+    </section>
 
+    <template id="arrow-template">
+      <svg
+        width="24"
+        height="6"
+        viewBox="0 0 700 400"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <rect x="300" y="300" width="100" height="100" fill="currentColor" />
+        <rect x="600" width="100" height="100" fill="currentColor" />
+        <rect x="500" y="100" width="100" height="100" fill="currentColor" />
+        <rect x="400" y="200" width="100" height="100" fill="currentColor" />
+        <rect
+          width="100"
+          height="100"
+          transform="matrix(-1 0 0 1 100 0)"
+          fill="currentColor"
+        />
+        <rect
+          width="100"
+          height="100"
+          transform="matrix(-1 0 0 1 200 100)"
+          fill="currentColor"
+        />
+        <rect
+          width="100"
+          height="100"
+          transform="matrix(-1 0 0 1 300 200)"
+          fill="currentColor"
+        />
+      </svg>
+    </template>
+    <template id="product-card-template">
+      <div class="product__card">
+        <img class="product__image" src="img/майнкрафт.jpg" alt="" />
+        <h2 class="product__title">Minecraft</h2>
+        <p class="product__description">
+          Игра-песочница на выживание, приключения Одиночный и
+          многопользовательский режимы
+        </p>
 
+        <ul class="product__card-platforms"></ul>
+        <a href="" class="product__link"></a>
+      </div>
+    </template>
+    <template id="windows">
+      <svg
+        width="800px"
+        height="800px"
+        viewBox="0 0 20 20"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink"
+      >
+        <title>windows [#174]</title>
+        <desc>Created with Sketch.</desc>
+        <defs></defs>
+        <g
+          id="Page-1"
+          stroke="none"
+          stroke-width="1"
+          fill="none"
+          fill-rule="evenodd"
+        >
+          <g
+            id="Dribbble-Light-Preview"
+            transform="translate(-60.000000, -7439.000000)"
+            fill="currentColor"
+          >
+            <g id="icons" transform="translate(56.000000, 160.000000)">
+              <path
+                d="M13.1458647,7289.43426 C13.1508772,7291.43316 13.1568922,7294.82929 13.1619048,7297.46884 C16.7759398,7297.95757 20.3899749,7298.4613 23.997995,7299 C23.997995,7295.84873 24.002005,7292.71146 23.997995,7289.71311 C20.3809524,7289.71311 16.7649123,7289.43426 13.1458647,7289.43426 M4,7289.43526 L4,7296.22153 C6.72581454,7296.58933 9.45162907,7296.94113 12.1724311,7297.34291 C12.1774436,7294.71736 12.1704261,7292.0908 12.1704261,7289.46524 C9.44661654,7289.47024 6.72380952,7289.42627 4,7289.43526 M4,7281.84344 L4,7288.61071 C6.72581454,7288.61771 9.45162907,7288.57673 12.1774436,7288.57973 C12.1754386,7285.96017 12.1754386,7283.34361 12.1724311,7280.72405 C9.44461153,7281.06486 6.71679198,7281.42567 4,7281.84344 M24,7288.47179 C20.3879699,7288.48578 16.7759398,7288.54075 13.1619048,7288.55175 C13.1598997,7285.88921 13.1598997,7283.22967 13.1619048,7280.56914 C16.7689223,7280.01844 20.3839599,7279.50072 23.997995,7279 C24,7282.15826 23.997995,7285.31353 24,7288.47179"
+                id="windows-[#174]"
+              ></path>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </template>
+    <template id="linux">
+      <svg
+        fill="currentColor"
+        width="800px"
+        height="800px"
+        viewBox="0 0 32 32"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <title>linux</title>
+        <path
+          d="M14.923 8.080c-0.025 0.072-0.141 0.061-0.207 0.082-0.059 0.031-0.107 0.085-0.175 0.085-0.062 0-0.162-0.025-0.17-0.085-0.012-0.082 0.11-0.166 0.187-0.166 0.050-0.024 0.108-0.037 0.169-0.037 0.056 0 0.109 0.011 0.157 0.032l-0.003-0.001c0.022 0.009 0.038 0.030 0.038 0.055 0 0.003-0 0.005-0.001 0.008l0-0v0.025h0.004zM15.611 8.080v-0.027c-0.008-0.025 0.016-0.052 0.036-0.062 0.046-0.020 0.1-0.032 0.157-0.032 0.061 0 0.119 0.014 0.17 0.038l-0.002-0.001c0.079 0 0.2 0.084 0.187 0.169-0.007 0.061-0.106 0.082-0.169 0.082-0.069 0-0.115-0.054-0.176-0.085-0.065-0.023-0.182-0.010-0.204-0.081zM16.963 10.058c-0.532 0.337-1.161 0.574-1.835 0.666l-0.024 0.003c-0.606-0.035-1.157-0.248-1.607-0.588l0.007 0.005c-0.192-0.167-0.35-0.335-0.466-0.419-0.205-0.167-0.18-0.416-0.092-0.416 0.136 0.020 0.161 0.167 0.249 0.25 0.12 0.082 0.269 0.25 0.45 0.416 0.397 0.328 0.899 0.541 1.45 0.583l0.009 0.001c0.654-0.057 1.249-0.267 1.763-0.592l-0.016 0.010c0.244-0.169 0.556-0.417 0.81-0.584 0.195-0.17 0.186-0.334 0.349-0.334 0.16 0.020 0.043 0.167-0.184 0.415-0.246 0.188-0.527 0.381-0.818 0.56l-0.044 0.025zM8.017 21.397h0.012c0.069 0 0.137 0.007 0.203 0.019l-0.007-0.001c0.544 0.14 0.992 0.478 1.273 0.931l0.005 0.009 1.137 2.079 0.004 0.004c0.457 0.773 0.948 1.442 1.497 2.059l-0.011-0.013c0.49 0.52 0.82 1.196 0.909 1.946l0.002 0.016v0.008c-0.012 0.817-0.613 1.491-1.396 1.616l-0.009 0.001c-0.2 0.031-0.432 0.048-0.667 0.048-0.857 0-1.659-0.233-2.347-0.64l0.021 0.012c-1.053-0.441-2.275-0.714-3.555-0.752l-0.015-0c-0.372-0.025-0.696-0.215-0.901-0.496l-0.002-0.003c-0.054-0.174-0.085-0.374-0.085-0.582 0-0.35 0.088-0.679 0.244-0.966l-0.005 0.011v-0.005l0.003-0.004c0.041-0.188 0.065-0.405 0.065-0.627 0-0.274-0.036-0.539-0.104-0.791l0.005 0.021c-0.041-0.15-0.065-0.323-0.065-0.502 0-0.242 0.043-0.473 0.123-0.687l-0.004 0.014c0.2-0.417 0.495-0.5 0.862-0.666 0.438-0.133 0.819-0.334 1.151-0.593l-0.008 0.006h0.002v-0.003c0.32-0.335 0.556-0.751 0.835-1.047 0.195-0.249 0.492-0.41 0.827-0.42l0.002-0zM21.531 21.336c-0.001 0.017-0.001 0.038-0.001 0.059 0 0.743 0.449 1.381 1.091 1.658l0.012 0.005c0.048 0.003 0.104 0.005 0.16 0.005 0.831 0 1.575-0.371 2.075-0.957l0.003-0.004 0.264-0.012c0.053-0.008 0.114-0.012 0.176-0.012 0.341 0 0.652 0.132 0.883 0.348l-0.001-0.001 0.004 0.004c0.249 0.301 0.422 0.673 0.487 1.082l0.002 0.013c0.055 0.505 0.238 0.96 0.517 1.34l-0.005-0.008c0.416 0.356 0.705 0.85 0.793 1.411l0.002 0.013 0.004-0.009v0.022l-0.004-0.015c-0.019 0.327-0.231 0.495-0.622 0.744-1.184 0.497-2.201 1.158-3.077 1.968l0.007-0.006c-0.608 0.792-1.501 1.339-2.523 1.486l-0.021 0.002c-0.074 0.010-0.16 0.016-0.247 0.016-0.768 0-1.428-0.464-1.716-1.126l-0.005-0.012-0.006-0.004c-0.093-0.286-0.146-0.615-0.146-0.956 0-0.416 0.079-0.813 0.224-1.178l-0.008 0.022c0.234-0.668 0.435-1.466 0.568-2.288l0.011-0.083c0.016-0.812 0.104-1.593 0.258-2.35l-0.014 0.083c0.085-0.518 0.381-0.954 0.794-1.225l0.007-0.004 0.056-0.027zM18.8 10.142c0.6 2.147 1.339 4.002 2.247 5.757l-0.079-0.167c0.613 1.090 1.090 2.355 1.363 3.695l0.014 0.084c0.009-0 0.020-0 0.031-0 0.217 0 0.427 0.029 0.627 0.084l-0.017-0.004c0.11-0.395 0.173-0.848 0.173-1.316 0-1.426-0.587-2.716-1.533-3.639l-0.001-0.001c-0.275-0.25-0.29-0.419-0.154-0.419 0.971 0.91 1.689 2.078 2.045 3.394l0.012 0.051c0.089 0.329 0.14 0.707 0.14 1.097 0 0.351-0.041 0.693-0.119 1.020l0.006-0.030c0.074 0.038 0.16 0.067 0.251 0.083l0.006 0.001c1.29 0.667 1.766 1.172 1.537 1.921v-0.054c-0.075-0.004-0.15 0-0.225 0h-0.020c0.189-0.584-0.227-1.031-1.331-1.53-1.143-0.5-2.057-0.42-2.212 0.581-0.011 0.049-0.019 0.106-0.022 0.165l-0 0.003c-0.073 0.030-0.16 0.058-0.25 0.078l-0.011 0.002c-0.508 0.336-0.87 0.859-0.989 1.469l-0.002 0.014c-0.148 0.695-0.241 1.5-0.256 2.323l-0 0.012v0.004c-0.091 0.637-0.23 1.207-0.418 1.753l0.020-0.066c-0.983 0.804-2.251 1.29-3.634 1.29-1.13 0-2.184-0.325-3.073-0.887l0.024 0.014c-0.146-0.253-0.313-0.472-0.503-0.667l0.001 0.001c-0.097-0.16-0.211-0.297-0.342-0.415l-0.002-0.001c0.207-0 0.407-0.031 0.596-0.088l-0.015 0.004c0.18-0.085 0.318-0.232 0.391-0.412l0.002-0.005c0.018-0.093 0.029-0.199 0.029-0.308 0-0.445-0.175-0.848-0.461-1.146l0.001 0.001c-0.619-0.761-1.359-1.395-2.196-1.88l-0.038-0.020c-0.671-0.388-1.179-0.995-1.43-1.722l-0.007-0.022c-0.093-0.318-0.147-0.684-0.147-1.062 0-0.353 0.047-0.695 0.134-1.021l-0.006 0.027c0.377-1.314 0.921-2.461 1.62-3.496l-0.028 0.043c0.134-0.081 0.046 0.169-0.51 1.217-0.474 0.713-0.757 1.59-0.757 2.533 0 0.84 0.224 1.627 0.616 2.306l-0.012-0.022c0.052-1.309 0.345-2.537 0.834-3.659l-0.025 0.065c1.055-1.902 1.854-4.111 2.275-6.452l0.020-0.131c0.060 0.045 0.271 0.169 0.361 0.252 0.272 0.166 0.475 0.416 0.737 0.581 0.267 0.26 0.633 0.42 1.035 0.42 0.021 0 0.042-0 0.063-0.001l-0.003 0c0.049 0.004 0.094 0.008 0.137 0.008 0.459-0.009 0.887-0.132 1.259-0.342l-0.013 0.007c0.362-0.167 0.65-0.417 0.925-0.5h0.006c0.535-0.145 0.983-0.454 1.3-0.869l0.004-0.006zM15.301 7.465c0.003 0 0.006-0 0.009-0 0.569 0 1.094 0.187 1.517 0.503l-0.007-0.005c0.378 0.234 0.814 0.433 1.275 0.574l0.040 0.010h0.004c0.246 0.11 0.449 0.281 0.594 0.494l0.003 0.005v-0.164c0.046 0.092 0.074 0.201 0.074 0.316 0 0.098-0.020 0.191-0.055 0.276l0.002-0.005c-0.288 0.507-0.755 0.884-1.313 1.048l-0.016 0.004v0.002c-0.335 0.169-0.626 0.416-0.968 0.581-0.35 0.21-0.771 0.334-1.222 0.334-0.015 0-0.030-0-0.045-0l0.002 0c-0.022 0.001-0.048 0.002-0.074 0.002-0.174 0-0.342-0.031-0.496-0.089l0.010 0.003c-0.159-0.087-0.29-0.169-0.417-0.257l0.014 0.010c-0.227-0.199-0.477-0.39-0.739-0.565l-0.026-0.016v-0.006h-0.006c-0.375-0.199-0.67-0.504-0.852-0.876l-0.005-0.012c-0.027-0.067-0.042-0.145-0.042-0.226 0-0.218 0.112-0.41 0.281-0.522l0.002-0.001c0.28-0.169 0.475-0.339 0.604-0.42 0.13-0.092 0.179-0.127 0.22-0.164h0.002v-0.004c0.268-0.339 0.623-0.599 1.032-0.746l0.016-0.005c0.174-0.050 0.374-0.079 0.581-0.081h0.001zM13.589 5.333h0.045c0.188 0.004 0.361 0.067 0.501 0.17l-0.002-0.002c0.179 0.159 0.325 0.352 0.425 0.57l0.004 0.011c0.113 0.245 0.183 0.53 0.191 0.83l0 0.003v0.005c0.004 0.046 0.006 0.099 0.006 0.152 0 0.063-0.003 0.126-0.009 0.188l0.001-0.008v0.1c-0.037 0.009-0.070 0.022-0.104 0.030-0.191 0.079-0.352 0.163-0.505 0.258l0.014-0.008c0.008-0.055 0.012-0.118 0.012-0.182 0-0.053-0.003-0.106-0.009-0.158l0.001 0.006v-0.019c-0.018-0.154-0.054-0.295-0.107-0.428l0.004 0.011c-0.041-0.132-0.113-0.244-0.207-0.333l-0-0c-0.055-0.050-0.128-0.081-0.209-0.081-0.007 0-0.014 0-0.021 0.001l0.001-0h-0.026c-0.103 0.011-0.189 0.075-0.232 0.163l-0.001 0.002c-0.077 0.093-0.13 0.208-0.15 0.334l-0 0.004c-0.023 0.086-0.035 0.185-0.035 0.287 0 0.044 0.002 0.088 0.007 0.131l-0-0.005v0.019c0.016 0.154 0.052 0.296 0.104 0.428l-0.004-0.011c0.042 0.132 0.113 0.245 0.207 0.335l0 0c0.012 0.012 0.026 0.022 0.042 0.030l0.001 0c-0.083 0.053-0.155 0.109-0.221 0.171l0.001-0.001c-0.045 0.040-0.1 0.070-0.161 0.084l-0.003 0.001c-0.123-0.147-0.237-0.312-0.335-0.486l-0.008-0.016c-0.113-0.245-0.183-0.529-0.194-0.83l-0-0.004c-0.004-0.048-0.006-0.104-0.006-0.161 0-0.241 0.039-0.473 0.11-0.69l-0.004 0.016c0.074-0.258 0.195-0.481 0.356-0.671l-0.002 0.003c0.127-0.15 0.313-0.245 0.522-0.25h0.001zM17.291 5.259h0.016c0.001 0 0.002 0 0.004 0 0.275 0 0.527 0.093 0.729 0.249l-0.003-0.002c0.229 0.177 0.413 0.4 0.542 0.655l0.005 0.011c0.121 0.266 0.196 0.575 0.207 0.901l0 0.004c0-0.025 0.007-0.050 0.007-0.075v0.131l-0.005-0.026-0.005-0.030c-0.003 0.32-0.071 0.622-0.193 0.897l0.006-0.014c-0.062 0.163-0.152 0.303-0.266 0.419l0-0c-0.030-0.018-0.067-0.035-0.104-0.050l-0.006-0.002c-0.135-0.042-0.253-0.099-0.36-0.169l0.005 0.003c-0.077-0.032-0.169-0.060-0.264-0.081l-0.011-0.002c0.081-0.076 0.156-0.157 0.225-0.243l0.004-0.005c0.063-0.148 0.102-0.319 0.11-0.499l0-0.003v-0.025c0-0.008 0-0.016 0-0.025 0-0.17-0.028-0.333-0.080-0.485l0.003 0.011c-0.063-0.159-0.14-0.296-0.232-0.421l0.004 0.005c-0.087-0.088-0.202-0.148-0.331-0.165l-0.003-0h-0.020c-0.001 0-0.003-0-0.004-0-0.132 0-0.25 0.065-0.322 0.164l-0.001 0.001c-0.116 0.113-0.204 0.253-0.254 0.41l-0.002 0.007c-0.063 0.147-0.104 0.318-0.112 0.496l-0 0.003v0.024c0.002 0.12 0.011 0.236 0.027 0.349l-0.002-0.015c-0.241-0.084-0.547-0.169-0.759-0.252-0.012-0.073-0.020-0.159-0.022-0.247l-0-0.003v-0.025c-0.001-0.020-0.001-0.043-0.001-0.066 0-0.324 0.069-0.631 0.194-0.908l-0.006 0.014c0.106-0.279 0.293-0.508 0.532-0.663l0.005-0.003c0.204-0.156 0.462-0.25 0.742-0.25h0zM16.63 1.004c-0.194 0-0.394 0.010-0.6 0.026-5.281 0.416-3.88 6.007-3.961 7.87-0.050 1.426-0.534 2.729-1.325 3.792l0.013-0.018c-1.407 1.602-2.555 3.474-3.351 5.523l-0.043 0.127c-0.258 0.685-0.408 1.476-0.408 2.302 0 0.285 0.018 0.566 0.052 0.841l-0.003-0.033c-0.056 0.046-0.103 0.102-0.136 0.166l-0.001 0.003c-0.325 0.335-0.562 0.75-0.829 1.048-0.283 0.217-0.615 0.388-0.975 0.494l-0.021 0.005c-0.464 0.139-0.842 0.442-1.075 0.841l-0.005 0.009c-0.104 0.212-0.165 0.461-0.165 0.725 0 0.010 0 0.019 0 0.029l-0-0.001c0.002 0.238 0.026 0.469 0.073 0.693l-0.004-0.023c0.056 0.219 0.088 0.471 0.088 0.73 0 0.17-0.014 0.337-0.041 0.5l0.002-0.018c-0.167 0.313-0.264 0.685-0.264 1.080 0 0.278 0.048 0.544 0.137 0.791l-0.005-0.016c0.273 0.388 0.686 0.662 1.164 0.749l0.011 0.002c1.274 0.107 2.451 0.373 3.561 0.78l-0.094-0.030c0.698 0.415 1.539 0.66 2.436 0.66 0.294 0 0.582-0.026 0.862-0.077l-0.029 0.004c0.667-0.151 1.211-0.586 1.504-1.169l0.006-0.013c0.734-0.004 1.537-0.336 2.824-0.417 0.873-0.072 1.967 0.334 3.22 0.25 0.037 0.159 0.086 0.298 0.148 0.429l-0.006-0.013 0.004 0.004c0.384 0.804 1.19 1.35 2.124 1.35 0.081 0 0.161-0.004 0.24-0.012l-0.010 0.001c1.151-0.17 2.139-0.768 2.813-1.623l0.007-0.009c0.843-0.768 1.827-1.401 2.905-1.853l0.067-0.025c0.432-0.191 0.742-0.585 0.81-1.059l0.001-0.007c-0.059-0.694-0.392-1.299-0.888-1.716l-0.004-0.003v-0.121l-0.004-0.004c-0.214-0.33-0.364-0.722-0.421-1.142l-0.002-0.015c-0.053-0.513-0.278-0.966-0.615-1.307l0 0h-0.004c-0.074-0.067-0.154-0.084-0.235-0.169-0.066-0.047-0.148-0.076-0.237-0.080l-0.001-0c0.195-0.602 0.308-1.294 0.308-2.013 0-0.94-0.193-1.835-0.541-2.647l0.017 0.044c-0.704-1.672-1.619-3.111-2.732-4.369l0.014 0.017c-1.105-1.082-1.828-2.551-1.948-4.187l-0.001-0.021c0.033-2.689 0.295-7.664-4.429-7.671z"
+        ></path>
+      </svg>
+    </template>
+    <template id="xbox">
+      <svg
+        fill="currentColor"
+        width="800px"
+        height="800px"
+        viewBox="0 0 32 32"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <title>xbox</title>
+        <path
+          d="M16 5.425c-1.888-1.125-4.106-1.922-6.473-2.249l-0.092-0.010c-0.070-0.005-0.152-0.008-0.234-0.008-0.613 0-1.188 0.16-1.687 0.441l0.017-0.009c2.357-1.634 5.277-2.61 8.426-2.61 0.008 0 0.016 0 0.024 0h0.019c0.005 0 0.011 0 0.018 0 3.157 0 6.086 0.976 8.501 2.642l-0.050-0.033c-0.478-0.272-1.051-0.433-1.662-0.433-0.085 0-0.169 0.003-0.252 0.009l0.011-0.001c-2.459 0.336-4.677 1.13-6.648 2.297l0.082-0.045zM5.554 5.268c-0.041 0.014-0.077 0.032-0.11 0.054l0.002-0.001c-2.758 2.723-4.466 6.504-4.466 10.684 0 3.584 1.256 6.875 3.353 9.457l-0.022-0.028c-1.754-3.261 4.48-12.455 7.61-16.159-3.53-3.521-5.277-4.062-6.015-4.062-0.010-0-0.021-0.001-0.032-0.001-0.115 0-0.225 0.021-0.326 0.060l0.006-0.002zM20.083 9.275c3.129 3.706 9.367 12.908 7.605 16.161 2.075-2.554 3.332-5.845 3.332-9.43 0-4.181-1.709-7.962-4.467-10.684l-0.002-0.002c-0.029-0.021-0.063-0.039-0.1-0.052l-0.003-0.001c-0.1-0.036-0.216-0.056-0.336-0.056-0.005 0-0.011 0-0.016 0h0.001c-0.741-0-2.485 0.543-6.014 4.063zM6.114 27.306c2.627 2.306 6.093 3.714 9.888 3.714s7.261-1.407 9.905-3.728l-0.017 0.015c2.349-2.393-5.402-10.901-9.89-14.29-4.483 3.39-12.24 11.897-9.886 14.29z"
+        ></path>
+      </svg>
+    </template>
+    <template id="playstation">
+      <svg
+        fill="currentColor"
+        width="800px"
+        height="800px"
+        viewBox="0 0 32 32"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <title>playstation</title>
+        <path
+          d="M3.262 24.248c-2.374-0.681-2.767-2.084-1.69-2.899 0.776-0.51 1.668-0.954 2.612-1.288l0.087-0.027 7.017-2.516v2.89l-5.030 1.839c-0.881 0.339-1.031 0.79-0.299 1.032 0.365 0.093 0.783 0.147 1.214 0.147 0.615 0 1.204-0.109 1.749-0.308l-0.035 0.011 2.422-0.882v2.592c-0.15 0.037-0.32 0.055-0.487 0.091-0.775 0.136-1.667 0.214-2.577 0.214-1.778 0-3.486-0.298-5.078-0.846l0.11 0.033zM18.049 24.544l7.868-2.843c0.893-0.322 1.032-0.781 0.307-1.022-0.363-0.089-0.779-0.14-1.208-0.14-0.622 0-1.22 0.108-1.774 0.305l0.037-0.011-5.255 1.874v-2.983l0.3-0.106c1.050-0.349 2.284-0.62 3.557-0.761l0.083-0.008c0.468-0.050 1.010-0.078 1.559-0.078 1.877 0 3.677 0.331 5.343 0.939l-0.108-0.035c2.309 0.751 2.549 1.839 1.969 2.589-0.559 0.557-1.235 0.998-1.988 1.282l-0.039 0.013-10.677 3.883v-2.869zM12.231 4.248v21.927l4.892 1.576v-18.39c0-0.862 0.38-1.438 0.992-1.238 0.795 0.225 0.95 1.017 0.95 1.881v7.342c3.050 1.491 5.451-0.003 5.451-3.939 0-4.045-1.407-5.842-5.546-7.282-1.785-0.648-4.040-1.294-6.347-1.805l-0.389-0.072z"
+        ></path>
+      </svg>
+    </template>
+    <template id="nintendo">
+      <svg
+        fill="currentColor"
+        width="800px"
+        height="800px"
+        viewBox="0 0 32 32"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M18.901 32h4.901c4.5 0 8.198-3.698 8.198-8.198v-15.604c0-4.5-3.698-8.198-8.198-8.198h-5c-0.099 0-0.203 0.099-0.203 0.198v31.604c0 0.099 0.099 0.198 0.302 0.198zM25 14.401c1.802 0 3.198 1.5 3.198 3.198 0 1.802-1.5 3.198-3.198 3.198-1.802 0-3.198-1.396-3.198-3.198-0.104-1.797 1.396-3.198 3.198-3.198zM15.198 0h-7c-4.5 0-8.198 3.698-8.198 8.198v15.604c0 4.5 3.698 8.198 8.198 8.198h7c0.099 0 0.203-0.099 0.203-0.198v-31.604c0-0.099-0.099-0.198-0.203-0.198zM12.901 29.401h-4.703c-3.099 0-5.599-2.5-5.599-5.599v-15.604c0-3.099 2.5-5.599 5.599-5.599h4.604zM5 9.599c0 1.698 1.302 3 3 3s3-1.302 3-3c0-1.698-1.302-3-3-3s-3 1.302-3 3z"
+        />
+      </svg>
+    </template>
+    <template id="apple">
+      <svg
+        width="800px"
+        height="800px"
+        viewBox="-1.5 0 20 20"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink"
+      >
+        <title>apple [#173]</title>
+        <desc>Created with Sketch.</desc>
+        <defs></defs>
+        <g
+          id="Page-1"
+          stroke="none"
+          stroke-width="1"
+          fill="none"
+          fill-rule="evenodd"
+        >
+          <g
+            id="Dribbble-Light-Preview"
+            transform="translate(-102.000000, -7439.000000)"
+            fill="currentColor"
+          >
+            <g id="icons" transform="translate(56.000000, 160.000000)">
+              <path
+                d="M57.5708873,7282.19296 C58.2999598,7281.34797 58.7914012,7280.17098 58.6569121,7279 C57.6062792,7279.04 56.3352055,7279.67099 55.5818643,7280.51498 C54.905374,7281.26397 54.3148354,7282.46095 54.4735932,7283.60894 C55.6455696,7283.69593 56.8418148,7283.03894 57.5708873,7282.19296 M60.1989864,7289.62485 C60.2283111,7292.65181 62.9696641,7293.65879 63,7293.67179 C62.9777537,7293.74279 62.562152,7295.10677 61.5560117,7296.51675 C60.6853718,7297.73474 59.7823735,7298.94772 58.3596204,7298.97372 C56.9621472,7298.99872 56.5121648,7298.17973 54.9134635,7298.17973 C53.3157735,7298.17973 52.8162425,7298.94772 51.4935978,7298.99872 C50.1203933,7299.04772 49.0738052,7297.68074 48.197098,7296.46676 C46.4032359,7293.98379 45.0330649,7289.44985 46.8734421,7286.3899 C47.7875635,7284.87092 49.4206455,7283.90793 51.1942837,7283.88393 C52.5422083,7283.85893 53.8153044,7284.75292 54.6394294,7284.75292 C55.4635543,7284.75292 57.0106846,7283.67793 58.6366882,7283.83593 C59.3172232,7283.86293 61.2283842,7284.09893 62.4549652,7285.8199 C62.355868,7285.8789 60.1747177,7287.09489 60.1989864,7289.62485"
+                id="apple-[#173]"
+              ></path>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </template>
+    <template id="android">
+      <svg
+        fill="currentColor"
+        width="800px"
+        height="800px"
+        viewBox="0 0 32 32"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <title>android</title>
+        <path
+          d="M23.35 12.653l2.496-4.323c0.044-0.074 0.070-0.164 0.070-0.26 0-0.287-0.232-0.519-0.519-0.519-0.191 0-0.358 0.103-0.448 0.257l-0.001 0.002-2.527 4.377c-1.887-0.867-4.094-1.373-6.419-1.373s-4.532 0.506-6.517 1.413l0.098-0.040-2.527-4.378c-0.091-0.156-0.259-0.26-0.45-0.26-0.287 0-0.519 0.232-0.519 0.519 0 0.096 0.026 0.185 0.071 0.262l-0.001-0.002 2.496 4.323c-4.286 2.367-7.236 6.697-7.643 11.744l-0.003 0.052h29.991c-0.41-5.099-3.36-9.429-7.57-11.758l-0.076-0.038zM9.098 20.176c-0 0-0 0-0 0-0.69 0-1.249-0.559-1.249-1.249s0.559-1.249 1.249-1.249c0.69 0 1.249 0.559 1.249 1.249v0c-0.001 0.689-0.559 1.248-1.249 1.249h-0zM22.902 20.176c-0 0-0 0-0 0-0.69 0-1.249-0.559-1.249-1.249s0.559-1.249 1.249-1.249c0.69 0 1.249 0.559 1.249 1.249v0c-0.001 0.689-0.559 1.248-1.249 1.249h-0z"
+        ></path>
+      </svg>
+    </template>
+    <template id="chrome">
+      <svg
+        fill="currentColor"
+        width="800px"
+        height="800px"
+        viewBox="0 0 32 32"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <title>chrome</title>
+        <path
+          d="M21.25 11.031h-10.063c-0.969 0-1.844 0.313-2.625 0.781-1.344 0.844-2.25 2.344-2.313 4.031l-3.875-6.719c2.063-2.625 5.219-4.344 8.813-4.344 4.406 0 8.25 2.563 10.063 6.25zM1.875 9.75l5 8.688c0.031 0.031 0.031 0.063 0.063 0.094 0.438 0.781 1.125 1.406 1.938 1.844 0.719 0.344 1.469 0.594 2.313 0.594s1.625-0.25 2.344-0.594l-3.906 6.719c-5.438-0.781-9.625-5.438-9.625-11.094 0-2.313 0.688-4.469 1.875-6.25zM13.813 11.813h7.781c0.5 1.281 0.813 2.719 0.813 4.188 0 6.188-5.031 11.188-11.219 11.188-0.25 0-0.469 0-0.719-0.031l5-8.625c0.031-0.031 0.031-0.063 0.063-0.094 0.406-0.75 0.625-1.563 0.625-2.438v-0.156c-0.063-1.688-1-3.188-2.344-4.031zM7.469 16c0-2.094 1.625-3.75 3.719-3.75s3.75 1.656 3.75 3.75-1.656 3.75-3.75 3.75-3.719-1.656-3.719-3.75z"
+        ></path>
+      </svg>
+    </template>
+    <template id="steam">
+      <svg
+        fill="currentColor"
+        width="800px"
+        height="800px"
+        viewBox="0 0 32 32"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <title>steam</title>
+        <path
+          d="M18.102 12.129c0-0 0-0 0-0.001 0-1.564 1.268-2.831 2.831-2.831s2.831 1.268 2.831 2.831c0 1.564-1.267 2.831-2.831 2.831-0 0-0 0-0.001 0h0c-0 0-0 0-0.001 0-1.563 0-2.83-1.267-2.83-2.83 0-0 0-0 0-0.001v0zM24.691 12.135c0-2.081-1.687-3.768-3.768-3.768s-3.768 1.687-3.768 3.768c0 2.081 1.687 3.768 3.768 3.768v0c2.080-0.003 3.765-1.688 3.768-3.767v-0zM10.427 23.76l-1.841-0.762c0.524 1.078 1.611 1.808 2.868 1.808 1.317 0 2.448-0.801 2.93-1.943l0.008-0.021c0.155-0.362 0.246-0.784 0.246-1.226 0-1.757-1.424-3.181-3.181-3.181-0.405 0-0.792 0.076-1.148 0.213l0.022-0.007 1.903 0.787c0.852 0.364 1.439 1.196 1.439 2.164 0 1.296-1.051 2.347-2.347 2.347-0.324 0-0.632-0.066-0.913-0.184l0.015 0.006zM15.974 1.004c-7.857 0.001-14.301 6.046-14.938 13.738l-0.004 0.054 8.038 3.322c0.668-0.462 1.495-0.737 2.387-0.737 0.001 0 0.002 0 0.002 0h-0c0.079 0 0.156 0.005 0.235 0.008l3.575-5.176v-0.074c0.003-3.12 2.533-5.648 5.653-5.648 3.122 0 5.653 2.531 5.653 5.653s-2.531 5.653-5.653 5.653h-0.131l-5.094 3.638c0 0.065 0.005 0.131 0.005 0.199 0 0.001 0 0.002 0 0.003 0 2.342-1.899 4.241-4.241 4.241-2.047 0-3.756-1.451-4.153-3.38l-0.005-0.027-5.755-2.383c1.841 6.345 7.601 10.905 14.425 10.905 8.281 0 14.994-6.713 14.994-14.994s-6.713-14.994-14.994-14.994c-0 0-0.001 0-0.001 0h0z"
+        ></path>
+      </svg>
+    </template>
+    <template id="fire">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 20 10.9"
+        title="Amazon Fire"
+      >
+        <path
+          fill="currentColor"
+          d="M2.54,10.7c-.32.01-.64.01-.96,0-.13,0-.25-.16-.25-.28.01-1.93,0-3.87,0-5.8-.35-.01-.69-.01-1.04-.01-.14,0-.21-.08-.3-.17,0-.2-.01-.41.02-.61.09-.22,1.07-.28,1.32-.32-.12-1.34-.06-3.2,1.61-3.47.64-.1,1.32-.07,1.93.16.2.18.15.51.14.76,0,.12-.08.17-.17.23-.04,0-.07,0-.11,0-.54-.09-1.32-.2-1.77.19-.36.31-.26,1.62-.25,2.1h1.91c.13,0,.21.08.3.16,0,.24,0,.47,0,.71,0,.13-.17.25-.3.24-.64,0-1.27,0-1.92,0,0,1.93,0,3.87,0,5.81,0,.09-.08.21-.14.28h-.06Z"
+        ></path>
+        <path
+          fill="currentColor"
+          d="M7.31,10.71c-.32,0-.64.03-.96,0-.19-.14-.19-.07-.2-.28-.04-2.19,0-4.39,0-6.58,0-.09.02-.2.09-.26.14-.12.85-.08,1.06-.07.19,0,.25.09.25.22.06,2.22,0,4.46,0,6.69,0,.12-.07.2-.15.28h-.11Z"
+        ></path>
+        <path
+          fill="currentColor"
+          d="M6.46,2.15c-.37-.18-.51-.56-.46-.96.03-.22.19-.41.35-.54.21-.16.61-.16.85-.09.5.15.65.71.49,1.15-.18.51-.8.62-1.23.43Z"
+        ></path>
+        <path
+          fill="currentColor"
+          d="M16.65,10.88c-1.24-.1-2.29-.96-2.64-2.15-.45-1.51-.3-3.4.82-4.58,1.04-1.08,3.24-1.17,4.34-.19.85.75.93,2.13.74,3.17-.03.15-.09.19-.21.28h-4.57c.07.72.2,1.43.77,1.93.89.77,2.89.41,3.9.03.02.31.04.64-.01.95-.43.56-2.45.64-3.14.56ZM18.56,6.48h.14c.07-.51.03-1.15-.3-1.58-.56-.72-1.95-.74-2.58-.09-.46.46-.59,1.04-.66,1.67,1.14,0,2.27,0,3.4,0Z"
+        ></path>
+        <path
+          fill="currentColor"
+          d="M10.6,10.71c-.32.01-.64.01-.96,0-.11,0-.22-.16-.22-.28.04-2.23,0-4.46,0-6.69,0-.1.09-.17.17-.22.3-.02.61-.01.9.02.23.11.22.8.24,1.04.66-.72,1.51-1.22,2.52-1.12.1.01.2.05.28.12.02.34.02.67,0,1.01-.03.06-.11.15-.17.15-.58,0-1.14-.04-1.69.16-.31.12-.59.28-.84.5,0,1.67,0,3.35,0,5.02,0,.07,0,.12-.01.19-.09.04-.14.09-.22.1Z"
+        ></path>
+      </svg>
+    </template>
 
-
-  <template id="arrow-template">
-    <svg width="24" height="6" viewBox="0 0 700 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="300" y="300" width="100" height="100" fill="currentColor" />
-      <rect x="600" width="100" height="100" fill="currentColor" />
-      <rect x="500" y="100" width="100" height="100" fill="currentColor" />
-      <rect x="400" y="200" width="100" height="100" fill="currentColor" />
-      <rect width="100" height="100" transform="matrix(-1 0 0 1 100 0)" fill="currentColor" />
-      <rect width="100" height="100" transform="matrix(-1 0 0 1 200 100)" fill="currentColor" />
-      <rect width="100" height="100" transform="matrix(-1 0 0 1 300 200)" fill="currentColor" />
-    </svg>
-  </template>
-  <template id="product-card-template">
-    <div class="product__card">
-<img class="product__image" src="img/майнкрафт.jpg" alt="">
-<h2 class="product__title">Minecraft</h2>
- <p class="prodict__description">Игра-песочница на выживание, приключения
-Одиночный и многопользовательский режимы</p>
-</div>
-  </template>
-  <script src="script.js"></script>
-</body>
-
+    <script src="script.js"></script>
+  </body>
 </html>
